@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/huss-huss-huss/:path*", "destination": "/:path*" }
+  ]
+}
